@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "QR Attendance",
+    "slug": "qr-attendance",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.demo.qrattendance"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow QR Attendance to access your camera to scan QR codes."
+        }
+      ]
+    ]
+  }
+}
